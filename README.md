@@ -1,3 +1,5 @@
+> **Chatgpt代充：[aishopvip.com](https://aishopvip.com)**
+
 # Windows Same-Name Folder
 
 Create an empty folder with the same name as a selected file directly from the Windows right-click menu.
