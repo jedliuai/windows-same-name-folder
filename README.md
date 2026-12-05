@@ -113,3 +113,9 @@ This repository is part of a practical automation toolkit by [Jed Liu](https://g
 ## License
 
 MIT License. See [LICENSE](LICENSE).
+
+---
+
+<!-- jedliuai-footer -->
+由 [Jed杰德](https://jedliuai.com/) 维护 · 用 AI 重构工作、生活与创作。<br />
+更多我用 AI 做的工具和教程：[jedliuai.com](https://jedliuai.com/)
